@@ -1,5 +1,5 @@
 # Postgres Database Schema 
-## users
+## `users`
 | **Column Name** | **Data Type** | **Details**               |
 |-----------------|---------------|---------------------------|
 | id              | integer       | not null, primary key     |
@@ -16,7 +16,7 @@
 * `has_many quizzes_followed` (inverse of follower)
 * `has_many comments` (inverse of commenter)
 
-## quizzes
+## `quizzes`
 | **Column Name** | **Data Type** | **Details**                        |
 |-----------------|---------------|------------------------------------|
 | id              | integer       | not null, primary key              |
@@ -33,7 +33,7 @@
 * `belongs_to user`
 * `has_many comments`
 
-## comments
+## `comments`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
