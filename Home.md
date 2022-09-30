@@ -1,1 +1,1 @@
-Welcome to the Sporcle wiki!
+# Welcome to the Sporcle wiki!
