@@ -5,6 +5,7 @@
 | id              | integer       | not null, primary key     |
 | username        | string        | not null, indexed, unique |
 | email           | string        | not null, indexed, unique |
+| image_url       | string        |                           |
 | password_digest | string        | not null                  |
 | session_token   | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
@@ -21,7 +22,7 @@
 |-----------------|---------------|------------------------------------|
 | id              | integer       | not null, primary key              |
 | title           | string        | not null, indexed, unique          |
-| description     | text          | not null                           |
+| description     | text          |                                    |
 | category        | string        | not null                           |
 | creator_id      | string        | not null, indexed, foreign_key     |
 | follower_id     | string        | not null, indexed, foreign_key     |
