@@ -7,19 +7,19 @@
    - ```POST /api/users``` - sign up
    - ```GET /api/users``` - user search
 
-##`quizzes`
+## `quizzes`
    - ```GET /api/games/:id``` - quiz show page
    - ```POST /api/games``` - create new quiz
    - ```DELETE /api/games``` - delete a quiz
 
-##`categories`
+## `categories`
   - ```GET /api/games/category/:id``` - category show page, renders all quizzes in that category
 
-##`comments`
+## `comments`
   - ```POST /api/comments``` - create new comment
   - ```DELETE /api/comments``` - delete comment
   - ```PATCH /api/comments/:id``` - edit comment
 
-##`follows`
+## `follows`
   - ```POST /api/games/:id/follows``` - follow quiz
   - ```DELETE /api/follows/:id``` - unfollow
