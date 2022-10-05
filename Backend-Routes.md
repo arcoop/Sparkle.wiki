@@ -8,7 +8,7 @@
    - ```GET /api/users``` - user search
 
 ```quizzes```
-   - ```GET /api/games/id``` - quiz show page
+   - ```GET /api/games/:id``` - quiz show page
    - ```POST /api/games``` - create new quiz
    - ```DELETE /api/games``` - delete a quiz
 
@@ -21,5 +21,5 @@
   - ```PATCH /api/comments/:id``` - edit comment
 
 ```follows```
-  - ```POST /api/game/:id/follows``` - follow quiz
+  - ```POST /api/games/:id/follows``` - follow quiz
   - ```DELETE /api/follows/:id``` - unfollow
