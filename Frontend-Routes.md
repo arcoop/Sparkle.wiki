@@ -7,7 +7,7 @@
 - ```/quizzes```
    - ```QuizIndex```
       - ```QuizIndexItem```
--```/categories```
+- ```/categories```
   - ```CategoryIndex```
    - ```CategoryIndexItem```
 - ```/users/:userId```
