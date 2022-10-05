@@ -11,7 +11,6 @@
    - ```GET /api/games/id``` - quiz show page
    - ```POST /api/games``` - create new quiz
    - ```DELETE /api/games``` - delete a quiz
-```
 
 ```categories```
   - ```GET /api/games/category/:id``` - category show page, renders all quizzes in that category
