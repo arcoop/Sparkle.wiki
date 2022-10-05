@@ -1,0 +1,18 @@
+- ```/```
+   - ```Splash```
+- ```/login```
+   - ```SessionForm```
+- ```/signup```
+   - ```SessionForm```
+- ```/quizzes```
+   - ```QuizIndex```
+      - ```QuizIndexItem```
+-```/categories```
+  - ```CategoryIndex```
+   - ```CategoryIndexItem```
+- ```/users/:userId```
+   - ```UserProfileComponent```
+   - ```UserProfileIndex```
+      - ```UserProfileIndexItem```
+- ```/create/new```
+    - ```AddQuizForm```
