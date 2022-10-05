@@ -2,7 +2,7 @@
 ## HTML
 - ```GET /``` - ```StaticPagesController#root```
 ## API Endpoints
-###```users```
+###users
    - ```GET /api/user/:id``` - user show page
    - ```POST /api/users``` - sign up
    - ```GET /api/users``` - user search
