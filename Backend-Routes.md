@@ -19,3 +19,7 @@
   - ```POST /api/comments``` - create new comment
   - ```DELETE /api/comments``` - delete comment
   - ```PATCH /api/comments/:id``` - edit comment
+
+```follows```
+  -```POST /api/game/:id/follows``` - follow quiz
+  -```DELETE /api/follows/:id``` - unfollow
