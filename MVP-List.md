@@ -15,7 +15,7 @@
 * Logged in users can comment on quizzes
 * Logged in users can edit comments
 * Logged in users can delete comment
-5. Like/Dislike comments
+### 5. Like/Dislike comments
 * Users can like or dislike comments
 * Users can remove likes or dislikes from comments
 ### 5. Search for Users
