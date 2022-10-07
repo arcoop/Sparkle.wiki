@@ -9,10 +9,12 @@
       - ```QuizIndexItem```
 - ```/categories```
   - ```CategoryIndex```
-   - ```CategoryIndexItem```
+     - ```CategoryIndexItem```
 - ```/users/:userId```
    - ```UserProfileComponent```
    - ```UserProfileIndex```
       - ```UserProfileIndexItem```
-- ```/create/new```
+- ```/quiz/new```
     - ```AddQuizForm```
+- ```/quiz/edit
+   - ```EditQuizFrom```
