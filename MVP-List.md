@@ -7,10 +7,11 @@
   * Creating quizzes
   * Commenting on quizzes
   * Following quizzes
-### 3. User ability to create a new quiz (CRUD)
-* Logged in users can create and post a new quiz
-* Logged in users can edit a quiz
-* Logged in users can delete a quiz (CRUD)
+### 3. Quizzes (CRUD)
+* Logged in users can create, view, update, and edit their own quizzes
+* Users can view quizzes
+* Logged in users can delete a quiz
+* Quiz Index page, quiz show page, quiz create and edit forms
 ### 4. User ability to comment on a quizzes
 * Logged in users can comment on quizzes
 * Logged in users can edit comments
