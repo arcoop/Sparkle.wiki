@@ -18,8 +18,8 @@
 ### 5. Like/Dislike comments
 * Users can like or dislike comments
 * Users can remove likes or dislikes from comments
-### 5. Search for Users
+### 6. Search for Users
 * Users can search for other users and view user profiles
-### 6. Search for Quizzes
+### 7. Search for Quizzes
 * Users can use keywords to search for quizzes 
-### 7. Production README
+### 8. Production README
